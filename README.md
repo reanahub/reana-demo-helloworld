@@ -138,7 +138,6 @@ of our analysis with its inputs, the code, the runtime environment, the
 computational workflow steps and the expected outputs:
 
 ```yaml
-version: 0.3.0
 inputs:
   files:
     - code/helloworld.py
